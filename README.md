@@ -13,7 +13,7 @@ https://linkedpastsjapan.org のソースです。`main` にpushすると、GitH
 | About本文 | `_includes/background.html`, `_includes/mission.html` |
 | メニュー | `_data/nav.yml` |
 
-`_drafts/` の記事はサイトには表示されませんが、リポジトリが公開されているため、GitHub上では誰でも読めます。
+`_drafts/` に置いた下書きは、ひな形の `example-post.md` を除いて `.gitignore` の対象です。GitHubには送られないため、バックアップは各自で行ってください。
 
 ## フォルダ構成
 

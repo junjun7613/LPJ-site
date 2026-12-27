@@ -4,3 +4,7 @@ _site/
 .jekyll-cache/
 .sass-cache/
 vendor/
+
+# 下書きは非公開（ひな形のみ管理）
+_drafts/*
+!_drafts/example-post.md
