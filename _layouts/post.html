@@ -3,7 +3,8 @@ layout: default
 ---
 <article>
   <header class="page-head"><div class="wrap">
-    <h1>{{ page.title | escape }}</h1>
+    {% assign title_ja = page.title | escape %}{% assign title_en = page.title_en | default: page.title | escape %}
+    <h1>{% include t.html ja=title_ja en=title_en %}</h1>
     <p><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y.%m.%d" }}</time>{% if page.author %} · {{ page.author | escape }}{% endif %}</p>
   </div></header>
   <div class="wrap section prose">

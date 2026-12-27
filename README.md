@@ -13,6 +13,8 @@ https://linkedpastsjapan.org のソースです。`main` にpushすると、GitH
 | About本文 | `_includes/background.html`, `_includes/mission.html` |
 | メニュー | `_data/nav.yml` |
 
+ブログ記事は日英両方で書けます（書き方はひな形を参照）。片方の言語だけの場合は、`title_en`、`description_en` と `<div>` の行を削除してください。
+
 `_drafts/` に置いた下書きは、ひな形の `example-post.md` を除いて `.gitignore` の対象です。GitHubには送られないため、バックアップは各自で行ってください。
 
 ## フォルダ構成

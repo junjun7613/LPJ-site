@@ -2,8 +2,10 @@
   {% for post in site.posts limit: include.limit %}
   <li>
     <p class="when"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time></p>
-    <div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
-    <p>{{ post.excerpt | strip_html | truncate: 120 }}</p></div>
+    {% assign title_ja = post.title | escape %}{% assign title_en = post.title_en | default: post.title | escape %}
+    {% assign text_ja = post.description | default: post.excerpt | strip_html | truncate: 120 %}{% assign text_en = post.description_en | default: text_ja | strip_html | truncate: 200 %}
+    <div><h3><a href="{{ post.url | relative_url }}">{% include t.html ja=title_ja en=title_en %}</a></h3>
+    <p>{% include t.html ja=text_ja en=text_en %}</p></div>
   </li>
   {% endfor %}
 </ul>
