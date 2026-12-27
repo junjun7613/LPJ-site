@@ -1,4 +1,11 @@
 # 新しいイベントを一番上に追加してください。終了日を過ぎるまで「開催予定」と自動表示されます。
+- title: デジタル人文学ワークショップ「AIでつながる資料と知識」joint with Linked Pasts Japan 2
+  title_en: "Digital Humanities Workshop “Connecting Sources and Knowledge with AI,” joint with Linked Pasts Japan 2"
+  url: https://sites.google.com/view/utdh/event/2026-02-23
+  start: "2026-02-23"
+  end: "2026-02-23"
+  place_ja: 東京大学八重洲アカデミックコモンズ／オンライン（Zoom）
+  place_en: The University of Tokyo Yaesu Academic Commons / Online (Zoom)
 - title: Joint Symposium of Linked Pasts 10 and Linked Pasts Japan 1
   url: https://codh.rois.ac.jp/conference/linked-pasts-10/
   start: "2024-12-09"

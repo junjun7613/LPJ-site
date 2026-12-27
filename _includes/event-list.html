@@ -3,7 +3,8 @@
   <li data-end="{{ e.end | default: e.start }}">
     <p class="when"><time datetime="{{ e.start }}">{{ e.start | date: "%Y.%m.%d" }}</time>{% if e.end and e.end != e.start %} – <time datetime="{{ e.end }}">{{ e.end | date: "%m.%d" }}</time>{% endif %}
       <span class="badge" hidden>{% include t.html ja="開催予定" en="Upcoming" %}</span></p>
-    <h3>{% if e.url %}<a href="{{ e.url }}">{{ e.title | escape }}</a>{% else %}{{ e.title | escape }}{% endif %}</h3>
+    {% assign title_ja = e.title | escape %}{% assign title_en = e.title_en | default: e.title | escape %}
+    <h3>{% if e.url %}<a href="{{ e.url }}">{% include t.html ja=title_ja en=title_en %}</a>{% else %}{% include t.html ja=title_ja en=title_en %}{% endif %}</h3>
     <p>{% include t.html ja=e.place_ja en=e.place_en %}</p>
   </li>
   {% endfor %}
