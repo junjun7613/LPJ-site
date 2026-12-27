@@ -4,7 +4,7 @@ url: https://linkedpastsjapan.org
 baseurl: ""
 lang: ja
 timezone: Asia/Tokyo
-email: jun_ogawa@nii.ac.jp
+email: j_ogawa@l.u-tokyo.ac.jp
 
 permalink: /blog/:year/:month/:day/:title/
 plugins:
