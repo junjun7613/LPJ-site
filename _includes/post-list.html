@@ -1,0 +1,9 @@
+<ul class="rows">
+  {% for post in site.posts limit: include.limit %}
+  <li>
+    <p class="when"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time></p>
+    <div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+    <p>{{ post.excerpt | strip_html | truncate: 120 }}</p></div>
+  </li>
+  {% endfor %}
+</ul>

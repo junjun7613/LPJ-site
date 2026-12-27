@@ -1,0 +1,14 @@
+<header class="site-head"><div class="wrap">
+  <a class="brand" href="{{ '/' | relative_url }}">Linked Pasts Japan</a>
+  <nav aria-label="Main">
+    {% for item in site.data.nav %}
+    {% assign current = false %}
+    {% if page.url == item.url %}{% assign current = true %}{% elsif item.url != '/' and page.url contains item.url %}{% assign current = true %}{% endif %}
+    <a href="{{ item.url | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ item.title }}</a>
+    {% endfor %}
+  </nav>
+  <div class="langs" role="group" aria-label="Language / 言語">
+    <button type="button" data-set-lang="ja" lang="ja" aria-pressed="true">日本語</button>
+    <button type="button" data-set-lang="en" lang="en" aria-pressed="false">English</button>
+  </div>
+</div></header>

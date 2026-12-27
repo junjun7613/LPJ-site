@@ -1,0 +1,21 @@
+title: Linked Pasts Japan
+description: 日本におけるLinked Dataを用いた人文学研究のためのコミュニティ / A community for humanities research using Linked Data in Japan
+url: https://linkedpastsjapan.org
+baseurl: ""
+lang: ja
+timezone: Asia/Tokyo
+email: jun_ogawa@nii.ac.jp
+
+permalink: /blog/:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default, image: /assets/img/ogp.jpg }
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

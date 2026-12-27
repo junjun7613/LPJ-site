@@ -1,0 +1,17 @@
+---
+title: About
+heading_ja: Linked Pasts Japanとは
+heading_en: What is Linked Pasts Japan?
+---
+<div class="wrap section prose">
+  {% include background.html %}
+  {% include mission.html %}
+</div>
+<section class="tint"><div class="wrap section">
+  <h2>{% include t.html ja="メンバー" en="Members" %}</h2>
+  <ul class="members">
+    {% for m in site.data.members %}
+    <li><h3>{% include t.html ja=m.ja en=m.en %}</h3><p>{% include t.html ja=m.org_ja en=m.org_en %}</p></li>
+    {% endfor %}
+  </ul>
+</div></section>

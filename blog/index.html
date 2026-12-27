@@ -1,0 +1,11 @@
+---
+title: Blog
+heading_ja: ブログ
+heading_en: Blog
+---
+<div class="wrap section">
+{% if site.posts.size > 0 %}{% include post-list.html %}{% else %}
+<p>{% include t.html ja="記事はまだありません。最新の情報はお知らせをご覧ください。" en="No posts yet. See News for the latest updates." %}</p>
+<p><a href="{{ '/news/' | relative_url }}">{% include t.html ja="お知らせを見る" en="Go to News" %}</a></p>
+{% endif %}
+</div>

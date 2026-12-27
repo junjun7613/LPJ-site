@@ -1,0 +1,13 @@
+# 新しいイベントを一番上に追加してください。終了日を過ぎるまで「開催予定」と自動表示されます。
+- title: Joint Symposium of Linked Pasts 10 and Linked Pasts Japan 1
+  url: https://codh.rois.ac.jp/conference/linked-pasts-10/
+  start: "2024-12-09"
+  end: "2024-12-12"
+  place_ja: 国立情報学研究所・一橋講堂
+  place_en: Hitotsubashi Hall, National Institute of Informatics
+- title: Linked Pasts Japan Kick-off
+  url: https://sites.google.com/view/lpjkickoff/home
+  start: "2024-03-07"
+  end: "2024-03-09"
+  place_ja: NII国際高等セミナーハウス（軽井沢）
+  place_en: NII International Seminar House, Karuizawa

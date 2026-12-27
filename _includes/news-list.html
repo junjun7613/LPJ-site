@@ -1,0 +1,9 @@
+<ul class="rows">
+  {% for item in site.data.news limit: include.limit %}
+  <li>
+    <p class="when">{{ item.date }}</p>
+    <div class="ja" lang="ja">{{ item.ja | markdownify }}</div>
+    <div class="en" lang="en">{{ item.en | markdownify }}</div>
+  </li>
+  {% endfor %}
+</ul>

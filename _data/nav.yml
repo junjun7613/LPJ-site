@@ -1,0 +1,5 @@
+- { title: Top, url: / }
+- { title: About, url: /about/ }
+- { title: News, url: /news/ }
+- { title: Events, url: /events/ }
+- { title: Blog, url: /blog/ }
