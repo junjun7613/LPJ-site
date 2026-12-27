@@ -71,7 +71,17 @@ html[lang="ja"] .en, html[lang="en"] .ja { display: none; }
 .prose > * { margin-bottom: 1.4em; }
 .prose h2 { margin-top: 2em; }
 .prose pre { overflow-x: auto; padding: 16px; background: var(--tint); }
-.prose :not(pre) > code { overflow-wrap: anywhere; }
+.prose code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; }
+.prose :not(pre) > code { padding: .1em .35em; border-radius: 3px; background: var(--tint); overflow-wrap: anywhere; }
+.prose pre { border-radius: 6px; line-height: 1.65; }
+
+/* コードの色分け（Rougeが付けるクラス） */
+.highlight :is(.c, .c1, .cm, .cp, .cs, .cd, .ch) { color: var(--muted); font-style: italic; }
+.highlight :is(.k, .kd, .kn, .kp, .kr, .kt, .kc, .ow, .nt) { color: #a83522; font-weight: 700; }
+.highlight :is(.s, .s1, .s2, .sb, .sc, .sd, .se, .sh, .si, .sr, .ss, .sx) { color: #1c6142; }
+.highlight :is(.nn, .na, .nv, .vi, .vg, .nl) { color: #17598a; }
+.highlight :is(.nf, .nc, .nb, .bp, .nd) { color: #6a3d8f; }
+.highlight :is(.m, .mi, .mf, .mh, .mo, .il) { color: #7d4600; }
 .prose table { display: block; overflow-x: auto; }
 
 /* 一覧 */
